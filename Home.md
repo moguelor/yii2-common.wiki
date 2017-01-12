@@ -4,4 +4,4 @@ This is a repository that include a lot of code modularized for yii2, components
 
 **Components**
 
-* [Resource Image](resource)
+* [Resource Image](Resource-Image)
